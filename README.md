@@ -49,7 +49,8 @@ A hardened multi-arch **Zen Browser** browser-accessible Web Desktop container b
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 402.2 MB, arm64: 1087.0 MB` |
 | Last verified build (UTC) | `2026-11-28` |
-| GHCR mirror | `ghcr.io/dgcosenza/zen-browser@sha256:f82eea5588435951037df0b2ad69e3561948a28e36bea8c11cb27a09443af808` |
+| Published multi-arch digest | `dgcosenza/zen-browser@sha256:f0e321d3cd0d2b8a8db5923d82ea0e22fbf3eb410e3b32c64cfa7967b9a7ca4d` |
+| GHCR mirror | `ghcr.io/dgcosenza/zen-browser@sha256:f0e321d3cd0d2b8a8db5923d82ea0e22fbf3eb410e3b32c64cfa7967b9a7ca4d` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (46 upstream-unfixed) |
 <!-- versions:end -->

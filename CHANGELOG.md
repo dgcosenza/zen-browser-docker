@@ -7,5 +7,16 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 
 ## [1.24.3b] — 2026-11-28
 
+### Automated Daily Build
+- Verified components: Zen Browser `1.24.3b`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (46 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR): `dgcosenza/zen-browser@sha256:f0e321d3cd0d2b8a8db5923d82ea0e22fbf3eb410e3b32c64cfa7967b9a7ca4d` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
+## [1.24.3b] — 2026-11-28
+
 ### Added
 - Initial hardened multi-arch (`linux/amd64`, `linux/arm64`) Debian 13 (`trixie-slim`) Zen Browser `1.24.3b` web desktop image with TigerVNC, Openbox, static noVNC `1.7.0`, NGINX HTTP/HTTPS proxy, live `HEALTHCHECK`, Cosign OIDC signing, SPDX/CycloneDX SBOMs, and SLSA Build L3 provenance.
