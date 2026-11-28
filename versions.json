@@ -1,0 +1,29 @@
+{
+  "image": "dgcosenza/zen-browser",
+  "upstream_name": "zen-browser/desktop",
+  "upstream_license": "MPL-2.0",
+  "packaging_license": "MIT",
+  "upstream_version": "1.24.3b",
+  "upstream_commit": "",
+  "changelog_version": "1.24.3b",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "sizes_mb": {},
+  "signed": true,
+  "slsa_provenance": true,
+  "components": {
+    "Zen Browser": "1.24.3b",
+    "Base OS": "Debian 13.8 (trixie-slim)"
+  },
+  "base_image": "debian:trixie-slim",
+  "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
+  "debian_version": "13.8",
+  "build_date": "2026-11-28",
+  "built_at_utc": "2026-11-28T00:00:00Z",
+  "image_digest": "",
+  "ghcr_digest": "",
+  "fixable_critical_high": 0,
+  "unfixed_cves": []
+}
