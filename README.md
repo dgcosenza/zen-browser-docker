@@ -46,8 +46,11 @@ A hardened multi-arch **Zen Browser** browser-accessible Web Desktop container b
 | Zen Browser | `1.24.3b` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
+| Uncompressed size (per arch) | `amd64: 402.2 MB, arm64: 1087.0 MB` |
+| Last verified build (UTC) | `2026-11-28` |
+| GHCR mirror | `ghcr.io/dgcosenza/zen-browser@sha256:b5a02c73db361adeaa5f38c49db81c51f54ea761672fd830fcc9000ab062b467` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (46 upstream-unfixed) |
 <!-- versions:end -->
 
 ## Supported Tags
