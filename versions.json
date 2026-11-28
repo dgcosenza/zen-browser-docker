@@ -24,9 +24,9 @@
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
   "build_date": "2026-11-28",
-  "built_at_utc": "2026-11-28T18:33:06Z",
+  "built_at_utc": "2026-11-28T18:47:01Z",
   "image_digest": "",
-  "ghcr_digest": "ghcr.io/dgcosenza/zen-browser@sha256:b5a02c73db361adeaa5f38c49db81c51f54ea761672fd830fcc9000ab062b467",
+  "ghcr_digest": "ghcr.io/dgcosenza/zen-browser@sha256:f82eea5588435951037df0b2ad69e3561948a28e36bea8c11cb27a09443af808",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2022-4055",
