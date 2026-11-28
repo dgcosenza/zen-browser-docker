@@ -83,7 +83,7 @@ ENV PUID=1000 \
     SCREEN_WIDTH=1440 \
     SCREEN_HEIGHT=900 \
     SCREEN_DEPTH=24 \
-    PATH="/usr/local/bin:/usr/bin:/bin:/usr/games"
+    PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games"
 
 EXPOSE 3000 3001
 VOLUME ["/config"]
