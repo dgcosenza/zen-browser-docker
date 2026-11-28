@@ -1,0 +1,27 @@
+services:
+  zen-browser:
+    image: dgcosenza/zen-browser:latest
+    container_name: zen-browser
+    restart: unless-stopped
+    shm_size: "1gb"
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:3001:3001"
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "Etc/UTC"
+      TITLE: "Zen Browser"
+      CUSTOM_USER: "admin"
+      PASSWORD_FILE: "/run/secrets/zen_browser_password"
+    secrets:
+      - zen_browser_password
+    volumes:
+      - zen_browser_config:/config
+secrets:
+  zen_browser_password:
+    file: ./secrets/zen_browser_password.txt
+volumes:
+  zen_browser_config:
