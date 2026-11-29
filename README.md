@@ -48,9 +48,9 @@ A hardened multi-arch **Zen Browser** browser-accessible Web Desktop container b
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 402.2 MB, arm64: 1087.0 MB` |
-| Last verified build (UTC) | `2026-11-28` |
-| Published multi-arch digest | `dgcosenza/zen-browser@sha256:f0e321d3cd0d2b8a8db5923d82ea0e22fbf3eb410e3b32c64cfa7967b9a7ca4d` |
-| GHCR mirror | `ghcr.io/dgcosenza/zen-browser@sha256:f0e321d3cd0d2b8a8db5923d82ea0e22fbf3eb410e3b32c64cfa7967b9a7ca4d` |
+| Last verified build (UTC) | `2026-11-29` |
+| Published multi-arch digest | `dgcosenza/zen-browser@sha256:e777afc07e32e262f87a5dcd9373dafb7c4b9c17134f8f2cdf4c3d1bdd5b5dce` |
+| GHCR mirror | `ghcr.io/dgcosenza/zen-browser@sha256:e777afc07e32e262f87a5dcd9373dafb7c4b9c17134f8f2cdf4c3d1bdd5b5dce` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (46 upstream-unfixed) |
 <!-- versions:end -->
