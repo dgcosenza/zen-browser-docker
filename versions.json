@@ -3,30 +3,30 @@
   "upstream_name": "zen-browser/desktop",
   "upstream_license": "MPL-2.0",
   "packaging_license": "MIT",
-  "upstream_version": "1.24.3b",
+  "upstream_version": "1.25b",
   "upstream_commit": "",
-  "changelog_version": "1.24.3b",
+  "changelog_version": "1.25b",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "402.2",
+    "amd64": "402.6",
     "arm64": "1087.0"
   },
   "signed": true,
   "slsa_provenance": true,
   "components": {
-    "Zen Browser": "1.24.3b",
+    "Zen Browser": "1.25b",
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
-  "build_date": "2026-11-29",
-  "built_at_utc": "2026-11-29T14:33:00Z",
-  "image_digest": "dgcosenza/zen-browser@sha256:e777afc07e32e262f87a5dcd9373dafb7c4b9c17134f8f2cdf4c3d1bdd5b5dce",
-  "ghcr_digest": "ghcr.io/dgcosenza/zen-browser@sha256:e777afc07e32e262f87a5dcd9373dafb7c4b9c17134f8f2cdf4c3d1bdd5b5dce",
+  "build_date": "2026-11-30",
+  "built_at_utc": "2026-11-30T17:25:32Z",
+  "image_digest": "dgcosenza/zen-browser@sha256:18d682454e158491046466f65fce63bc960826d253685ded51717c93649481b8",
+  "ghcr_digest": "ghcr.io/dgcosenza/zen-browser@sha256:18d682454e158491046466f65fce63bc960826d253685ded51717c93649481b8",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2022-4055",
@@ -65,7 +65,6 @@
     "CVE-2026-82049",
     "CVE-2026-8458",
     "CVE-2026-86138",
-    "CVE-2026-86139",
     "CVE-2026-86140",
     "CVE-2026-86142",
     "CVE-2026-86143",
