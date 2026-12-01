@@ -33,7 +33,7 @@ A hardened multi-arch **Zen Browser** browser-accessible Web Desktop container b
 
 - **Docker Hub:** [`dgcosenza/zen-browser`](https://hub.docker.com/r/dgcosenza/zen-browser)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/zen-browser`](https://github.com/dgcosenza/zen-browser-docker/pkgs/container/zen-browser) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/zen-browser`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/zen-browser`](https://gitlab.com/dgcosenza/containers/container_registry/13089929) (identical signed digest)
 - **Source Repository:** [`dgcosenza/zen-browser-docker`](https://github.com/dgcosenza/zen-browser-docker)
 
 ## Overview
@@ -58,6 +58,8 @@ A hardened multi-arch **Zen Browser** browser-accessible Web Desktop container b
 <!-- versions:end -->
 
 ## Supported Tags
+
+Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/zen-browser`), **GHCR** (`ghcr.io/dgcosenza/zen-browser`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/zen-browser`).
 
 | Tag | Policy | Description |
 | --- | --- | --- |
@@ -156,6 +158,8 @@ cosign verify \
   --certificate-identity-regexp="^https://github\.com/dgcosenza/zen-browser-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/zen-browser:latest
+
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/zen-browser:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/zen-browser:latest)
 
 gh attestation verify oci://ghcr.io/dgcosenza/zen-browser:latest --owner dgcosenza
 ```
