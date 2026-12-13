@@ -13,7 +13,7 @@ trap cleanup EXIT
 
 ZEN_VER="$(docker run --rm "$IMAGE" /opt/zen/zen --version)"
 echo "Zen binary: ${ZEN_VER}"
-printf "%s" "$ZEN_VER" | grep -qE "Zen [0-9]+\."
+grep -qE "Zen [0-9]+\." <<< "$ZEN_VER"
 
 docker volume create "$VOL" >/dev/null
 
@@ -54,9 +54,15 @@ test "$AUTH_CODE" = "200"
 
 PID1_COMM="$(docker exec "$NAME" cat /proc/1/comm)"
 test "$PID1_COMM" = "tini"
-docker exec "$NAME" ps -eo user,comm | grep -qE '^abc[[:space:]]+Xtigervnc$'
-docker exec "$NAME" ps -eo user,comm | grep -qE '^abc[[:space:]]+openbox$'
-docker exec "$NAME" ps -eo user,comm | grep -qE '^abc[[:space:]]+nginx$'
+docker exec "$NAME" ps -eo user,comm | grep -E '^abc[[:space:]]+Xtigervnc$' >/dev/null
+docker exec "$NAME" ps -eo user,comm | grep -E '^abc[[:space:]]+openbox$' >/dev/null
+docker exec "$NAME" ps -eo user,comm | grep -E '^abc[[:space:]]+nginx$' >/dev/null
+
+
+# Verify end-to-end healthcheck script and ECDSA P-384 TLS certificate
+docker exec "$NAME" /usr/local/bin/healthcheck.sh
+CERT_TEXT="$(docker exec "$NAME" openssl x509 -in /config/ssl/cert.pem -noout -text)"
+grep -q "secp384r1" <<< "$CERT_TEXT"
 
 if docker exec "$NAME" sh -c "curl -sk -o /dev/null -w '%{http_code}' --max-time 3 https://127.0.0.1:59999/ | grep -qE '^(200|301|302|401)$'"; then
   echo "ERROR: healthcheck unexpectedly passed on closed port 59999" >&2

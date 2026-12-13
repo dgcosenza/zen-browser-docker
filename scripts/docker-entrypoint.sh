@@ -44,7 +44,7 @@ fi
 CERT_FILE="/config/ssl/cert.pem"
 KEY_FILE="/config/ssl/cert.key"
 if [ ! -f "$CERT_FILE" ] || [ ! -f "$KEY_FILE" ]; then
-  openssl req -x509 -nodes -newkey rsa:2048 -days 3650 \
+  openssl req -x509 -nodes -newkey ec -pkeyopt ec_paramgen_curve:P-384 -days 3650 \
     -subj "/CN=localhost" \
     -keyout "$KEY_FILE" \
     -out "$CERT_FILE" >/dev/null 2>&1

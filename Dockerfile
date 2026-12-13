@@ -73,6 +73,7 @@ RUN set -eux; \
 
 COPY defaults/ /defaults/
 COPY --chmod=0755 scripts/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
+COPY --chmod=0755 scripts/healthcheck.sh /usr/local/bin/healthcheck.sh
 
 ENV PUID=1000 \
     PGID=1000 \
@@ -89,6 +90,6 @@ EXPOSE 3000 3001
 VOLUME ["/config"]
 
 HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 \
-    CMD ["sh", "-c", "curl -sk -o /dev/null -w '%{http_code}' --max-time 5 https://127.0.0.1:3001/ | grep -qE '^(200|301|302|401)$'"]
+    CMD ["/usr/local/bin/healthcheck.sh"]
 
 ENTRYPOINT ["/usr/bin/tini", "--", "/usr/local/bin/docker-entrypoint.sh"]
