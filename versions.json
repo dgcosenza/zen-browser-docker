@@ -11,8 +11,8 @@
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "413.0",
-    "arm64": "1122.3"
+    "amd64": "403.1",
+    "arm64": "1085.1"
   },
   "signed": true,
   "slsa_provenance": true,
@@ -21,12 +21,12 @@
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
-  "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
+  "base_digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
   "debian_version": "13.8",
-  "build_date": "2026-12-18",
-  "built_at_utc": "2026-12-18T11:46:29Z",
-  "image_digest": "dgcosenza/zen-browser@sha256:a0ec3776c14be94c1275ed79a586be6b2aea3924f94e9b06ab3bd701578f99cb",
-  "ghcr_digest": "ghcr.io/dgcosenza/zen-browser@sha256:a0ec3776c14be94c1275ed79a586be6b2aea3924f94e9b06ab3bd701578f99cb",
+  "build_date": "2026-12-19",
+  "built_at_utc": "2026-12-19T11:04:54Z",
+  "image_digest": "dgcosenza/zen-browser@sha256:da391b1ae57d80be5e0e362191dd193b1afa01877d347c9f31f2326b4bc24046",
+  "ghcr_digest": "ghcr.io/dgcosenza/zen-browser@sha256:da391b1ae57d80be5e0e362191dd193b1afa01877d347c9f31f2326b4bc24046",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2022-4055",
@@ -47,6 +47,8 @@
     "CVE-2026-137717",
     "CVE-2026-137992",
     "CVE-2026-15308",
+    "CVE-2026-154739",
+    "CVE-2026-154740",
     "CVE-2026-16742",
     "CVE-2026-19445",
     "CVE-2026-19553",
