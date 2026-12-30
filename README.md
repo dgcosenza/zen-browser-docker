@@ -51,10 +51,10 @@ A hardened multi-arch **Zen Browser** browser-accessible Web Desktop container b
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 403.1 MB, arm64: 1085.2 MB` |
-| Last verified build (UTC) | `2026-12-29` |
-| Published multi-arch digest | `dgcosenza/zen-browser@sha256:657ec8ba13b16c8d4c48e2f6d820ade85dc2ef965a2576b853b841970f9c4675` |
-| GHCR mirror | `ghcr.io/dgcosenza/zen-browser@sha256:657ec8ba13b16c8d4c48e2f6d820ade85dc2ef965a2576b853b841970f9c4675` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/zen-browser@sha256:657ec8ba13b16c8d4c48e2f6d820ade85dc2ef965a2576b853b841970f9c4675` |
+| Last verified build (UTC) | `2026-12-30` |
+| Published multi-arch digest | `dgcosenza/zen-browser@sha256:50107773e19b41171793e1ef42152cfe5c9bdd90f9395d8e6147df4bc783252c` |
+| GHCR mirror | `ghcr.io/dgcosenza/zen-browser@sha256:50107773e19b41171793e1ef42152cfe5c9bdd90f9395d8e6147df4bc783252c` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/zen-browser@sha256:50107773e19b41171793e1ef42152cfe5c9bdd90f9395d8e6147df4bc783252c` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (53 upstream-unfixed) |
 <!-- versions:end -->
