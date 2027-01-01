@@ -1,1 +1,1 @@
-Hardened multi-arch Zen Browser Linux Web Desktop on Debian 13 (noVNC, signed, 0 fixable CVEs).
+Isolated Zen Browser desktop in a container via noVNC web desktop. Hardened Debian 13, 0 CVEs.
